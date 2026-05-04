@@ -1,7 +1,7 @@
 # Corporate Talent Hub - MVC + JDBC (Java 17+)
 
 ## Descripción
-Sistema completo de gestión de empleados con **patrón MVC**, **persistencia JDBC** (PreparedStatement seguro), **Records inmutables** y **try-with-resources** moderno. Cumple h5.txt: CRUD, legacy/modern comments, reporte con text blocks.
+Sistema completo de gestión de empleados con **patrón MVC**, **persistencia JDBC** (PreparedStatement seguro), **Records inmutables** y **try-with-resources** moderno.  CRUD, legacy/modern comments, reporte con text blocks.
 
 ## Estructura
 ```
@@ -78,4 +78,3 @@ Datos persisten en DB. Prueba con H2 primero.
 - **VSCode Warning**: Ignora package mismatch (marca src/main/java como Sources Root).
 - **Legacy Comment**: En DatabaseUtil.java.
 
-¡Listo para producción!
